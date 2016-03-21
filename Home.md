@@ -7,7 +7,7 @@
 References: [Here](http://eigen.tuxfamily.org/dox/group__TutorialAdvancedInitialization.html),
             [here](http://www.cc.gatech.edu/classes/AY2015/cs4496_spring/Eigen.html)
 
-The motivation of this page is to show some Eigen example calls. Comments welcome!
+The motivation of this page is to show some Eigen example calls. Comments and edits are welcome!
 
 ## Eigen::Vector3d()
 
