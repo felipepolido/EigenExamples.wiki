@@ -133,7 +133,7 @@ cout << "m * v2 =" << endl << m * v2 << endl;
 
 //Accessing matrix:
 Eigen::MatrixXd A2 = Eigen::MatrixXd::Random(7, 9);
-std::cout << "The element at fourth row and 7the column is " << A2(3, 6) << std::endl;
+std::cout << "The fourth row and 7th column element is " << A2(3, 6) << std::endl;
 
 Eigen::MatrixXd B2 = A2.block(1, 2, 3, 3);
 std::cout << "Take sub-matrix whose upper left corner is A(1, 2)" 
