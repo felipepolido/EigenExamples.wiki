@@ -7,7 +7,7 @@
 References: [Here](http://www.cc.gatech.edu/classes/AY2015/cs4496_spring/Eigen.html),
             [here](http://eigen.tuxfamily.org/dox/group__TutorialAdvancedInitialization.html)
 
-The motivation of this page is to show some example Eigen calls. 
+The motivation of this page is to show some Eigen example calls. 
 
 ## Eigen::Vector3d()
 
@@ -31,9 +31,7 @@ Eigen::Vector3d vCrossw = v.cross(w); // cross product of two vectors
 
 ```
 
-
 ## Eigen::Quaterniond()
-
 
 ```
 Eigen::Quaterniond rot;
@@ -71,8 +69,8 @@ std::cout << "Compare with the result using an rotation matrix "
 Eigen::Quaterniond a = Eigen::Quaterniond::Identity();
 Eigen::Quaterniond b = Eigen::Quaterniond::Identity();
 Eigen::Quaterniond c; 
-// Adding two quaternion as two 4x1 vectors is not supported by the EIgen API.
-//That is, c = a + b is not allowed. We have to do this in a hard way
+// Adding two quaternion as two 4x1 vectors is not supported by the Eigen API.
+//That is, c = a + b is not allowed. The solution is to add each element:
 
 c.w() = a.w() + b.w();
 c.x() = a.x() + b.x();
@@ -80,7 +78,6 @@ c.y() = a.y() + b.y();
 c.z() = a.z() + b.z();
 
 ```
-
 
 ## Eigen::Affine3d()  
 Affine3d is a Pose type message( contains a Vector 3d and Quaterniond/RotationMatrix). It is great for computing several subsequent transformations.
@@ -96,8 +93,6 @@ aff.prerotate(rot.toRotationMatrix());
 
 Eigen::MatrixXd normalMatrix = aff.linear().inverse().transpose();
 
-
-
 ```
 
 To get the translation and rotation portions you can do:
@@ -107,7 +102,6 @@ pos = aff.translation();
 rot = aff.linear();
 aff.linear().col(0);
 ```
-
 
 ## Eigen::MatrixXd()
 
@@ -130,8 +124,7 @@ Eigen::Vector3d v2(1,2,3);
 cout << "m =" << endl << m << endl;
 cout << "m * v2 =" << endl << m * v2 << endl;
 
-
-//Accessing matrix:
+//Accessing matrices:
 Eigen::MatrixXd A2 = Eigen::MatrixXd::Random(7, 9);
 std::cout << "The fourth row and 7th column element is " << A2(3, 6) << std::endl;
 
