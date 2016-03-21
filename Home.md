@@ -62,7 +62,8 @@ Eigen::Vector3d rotatedV = rotatedP.vec();
 std::cout << "We can now use it to rotate a vector " << std::endl 
 << vec << " to " << std::endl << rotatedV << std::endl;
 
-Eigen::Matrix3d R = q.toRotationMatrix(); // convert a quaternion to a 3x3 rotation matrix
+// convert a quaternion to a 3x3 rotation matrix:
+Eigen::Matrix3d R = q.toRotationMatrix(); 
 
 std::cout << "Compare with the result using an rotation matrix " 
 << std::endl << R * vec << std::endl;
@@ -134,7 +135,8 @@ Eigen::MatrixXd A2 = Eigen::MatrixXd::Random(7, 9);
 std::cout << "The element at fourth row and 7the column is " << A2(3, 6) << std::endl;
 
 Eigen::MatrixXd B2 = A2.block(1, 2, 3, 3);
-std::cout << "Take sub-matrix whose upper left corner is A(1, 2)" << std::endl << B2 << std::endl;
+std::cout << "Take sub-matrix whose upper left corner is A(1, 2)" 
+<< std::endl << B2 << std::endl;
 
 Eigen::VectorXd a2 = A2.col(1); // take the second column of A
 Eigen::VectorXd b2 = B2.row(0); // take the first row of B2
