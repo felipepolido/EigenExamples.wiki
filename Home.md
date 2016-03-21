@@ -7,7 +7,7 @@
 References: [Here](http://www.cc.gatech.edu/classes/AY2015/cs4496_spring/Eigen.html),
             [here](http://eigen.tuxfamily.org/dox/group__TutorialAdvancedInitialization.html)
 
-The motivation of this page is to show some examples of how-to use Eigen. The most common variable types for Robotics are Vector3d, Quaterniond, Affine3d and Matrices. 
+The motivation of this page is to show some example Eigen calls. 
 
 ## Eigen::Vector3d()
 
