@@ -5,7 +5,7 @@
 [Eigen Webpage](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
 References: [Here](http://eigen.tuxfamily.org/dox/group__TutorialAdvancedInitialization.html),
-            [here](http://eigen.tuxfamily.org/dox/group__TutorialLinearAlgebra.html), and
+            [here](http://eigen.tuxfamily.org/dox/group__DenseMatrixManipulation__chapter.html), and
             [here](http://www.cc.gatech.edu/classes/AY2015/cs4496_spring/Eigen.html)
 
 The motivation of this page is to show some Eigen example calls.
