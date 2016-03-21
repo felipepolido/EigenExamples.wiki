@@ -119,7 +119,8 @@ A << 1, 2,
      3, 4;
 
 Eigen::MatrixXd B = A.transpose();// the transpose of A is a 2x3 matrix
-Eigen::MatrixXd C = (B * A).inverse();// computer the inverse of BA, which is a 2x2 matrix
+// computer the inverse of BA, which is a 2x2 matrix:
+Eigen::MatrixXd C = (B * A).inverse();
 Eigen::Matrix3d D = Eigen::Matrix3d::Identity();
 
 Eigen::Matrix3d m = Eigen::Matrix3d::Random();
