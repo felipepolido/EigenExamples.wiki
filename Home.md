@@ -85,6 +85,10 @@ Affine3d is a Pose type message( contains a Vector 3d and Quaterniond/RotationMa
 ```
 Eigen::Affine3d aff = Eigen::Affine3d::Identity();
 
+aff.translation() = pos;
+aff.translation() = Eigen::Vector3d(0.7,0.4,1.1);
+aff.linear() = rot.toRotationMatrix();
+
 aff.translate(Eigen::Vector3d(0,0.0,0.03));
 aff.pretranslate(pos);
 
