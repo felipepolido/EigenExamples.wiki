@@ -99,7 +99,7 @@ Eigen::MatrixXd normalMatrix = aff.linear().inverse().transpose();
 
 ```
 
-To get the translation and rotation portions you can do:
+To get the translation and rotation portions:
 
 ```
 pos = aff.translation();
