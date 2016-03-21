@@ -5,6 +5,7 @@
 [Eigen Webpage](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
 References: [Here](http://eigen.tuxfamily.org/dox/group__TutorialAdvancedInitialization.html),
+            [here](http://eigen.tuxfamily.org/dox/group__TutorialLinearAlgebra.html), and
             [here](http://www.cc.gatech.edu/classes/AY2015/cs4496_spring/Eigen.html)
 
 The motivation of this page is to show some Eigen example calls.
@@ -119,6 +120,7 @@ A << 1, 2,
 Eigen::MatrixXd B = A.transpose();// the transpose of A is a 2x3 matrix
 // computer the inverse of BA, which is a 2x2 matrix:
 Eigen::MatrixXd C = (B * A).inverse();
+C.determinant(); //compute determinant
 Eigen::Matrix3d D = Eigen::Matrix3d::Identity();
 
 Eigen::Matrix3d m = Eigen::Matrix3d::Random();
