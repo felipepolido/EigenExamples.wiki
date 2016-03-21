@@ -4,10 +4,10 @@
 
 [Eigen Webpage](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
-References: [Here](http://www.cc.gatech.edu/classes/AY2015/cs4496_spring/Eigen.html),
-            [here](http://eigen.tuxfamily.org/dox/group__TutorialAdvancedInitialization.html)
+References: [Here](http://eigen.tuxfamily.org/dox/group__TutorialAdvancedInitialization.html),
+            [here](http://www.cc.gatech.edu/classes/AY2015/cs4496_spring/Eigen.html)
 
-The motivation of this page is to show some Eigen example calls. 
+The motivation of this page is to show some Eigen example calls. Comments welcome!
 
 ## Eigen::Vector3d()
 
