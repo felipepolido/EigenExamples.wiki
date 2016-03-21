@@ -102,7 +102,7 @@ aff.linear().col(0);
 ```
 
 
-## Eigen::Matrix<double,X,X>
+## Eigen::MatrixXd()
 
 ```
 //Transpose and inverse:
