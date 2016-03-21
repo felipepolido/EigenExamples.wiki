@@ -65,7 +65,8 @@ std::cout << "Compare with the result using an rotation matrix " << std::endl <<
 
 Eigen::Quaterniond a = Eigen::Quaterniond::Identity();
 Eigen::Quaterniond b = Eigen::Quaterniond::Identity();
-Eigen::Quaterniond c; // Adding two quaternion as two 4x1 vectors is not supported by the EIgen API. That is, c = a + b is not allowed. We have to do this in a hard way
+Eigen::Quaterniond c; // Adding two quaternion as two 4x1 vectors is not supported by the EIgen API.
+//That is, c = a + b is not allowed. We have to do this in a hard way
 
 c.w() = a.w() + b.w();
 c.x() = a.x() + b.x();
