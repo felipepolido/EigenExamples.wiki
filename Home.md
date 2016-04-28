@@ -12,7 +12,7 @@ The motivation of this page is to show some Eigen example calls.
 
 ## Eigen::Vector3d()
 
-```
+```cpp
 Eigen::Vector3d pos;
 pos << 0.0,-2.0,1.0;
 Eigen::Vector3d pos2 = Eigen::Vector3d(1,-3,0.5);
@@ -34,7 +34,7 @@ Eigen::Vector3d vCrossw = v.cross(w); // cross product of two vectors
 
 ## Eigen::Quaterniond()
 
-```
+```cpp
 Eigen::Quaterniond rot;
 
 rot.setFromTwoVectors(Eigen::Vector3d(0,1,0), pos);
@@ -83,7 +83,7 @@ c.z() = a.z() + b.z();
 ## Eigen::Affine3d()  
 Affine3d is a Pose type message( contains a Vector 3d and Quaterniond/RotationMatrix). It is great for computing several subsequent transformations.
 
-```
+```cpp
 Eigen::Affine3d aff = Eigen::Affine3d::Identity();
 
 aff.translation() = pos;
@@ -102,7 +102,7 @@ Eigen::MatrixXd normalMatrix = aff.linear().inverse().transpose();
 
 To get the translation and rotation portions:
 
-```
+```cpp
 pos = aff.translation();
 rot = aff.linear();
 aff.linear().col(0);
